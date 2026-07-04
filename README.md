@@ -50,3 +50,4 @@ Se ele ficar parado por muito tempo, está baixando dados do Yahoo Finance para 
 
 O comportamento principal do projeto está em `finrl_ddqn\main.py` e a validação rápida fica em `finrl_ddqn\test.py`.
 
+
