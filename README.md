@@ -15,6 +15,7 @@ py -3.11 -m venv venv
 py -3.11 -m pip install --upgrade pip
 py -3.11 -m pip install -r finrl_ddqn\requirements.txt
 py -3.11 finrl_ddqn\env.py --smoke
+py -3.11 finrl_ddqn\test.py
 ```
 
 O `--smoke` usa uma janela menor de dados, salva cache local em `.cache/finrl` e é o melhor primeiro teste. Se quiser rodar a configuração completa depois, use `py -3.11 finrl_ddqn\env.py`.
@@ -47,5 +48,5 @@ Se ele ficar parado por muito tempo, está baixando dados do Yahoo Finance para 
 
 ## Observações
 
-O arquivo `finrl_ddqn\main.py` está vazio hoje. O comportamento efetivo do projeto está em `finrl_ddqn\env.py`.
+O comportamento principal do projeto está em `finrl_ddqn\main.py` e a validação rápida fica em `finrl_ddqn\test.py`.
 
